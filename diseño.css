@@ -1,0 +1,67 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #333;
+}
+
+/* El tablero del juego */
+.tablero {
+    display: grid;
+    grid-template-columns: repeat(3, 100px); /* 3 columnas de 100px cada una */
+    grid-template-rows: repeat(3, 100px);    /* 3 filas de 100px cada una */
+    gap: 5px;                                /* Espacio entre piezas */
+    background-color: #34495e;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo de cada pieza */
+.pieza {
+    background-color: #3498db;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+/* Efecto cuando pasas el mouse por encima */
+.pieza:hover {
+    background-color: #2980b9;
+}
+
+/* La pieza vacía (donde se moverán las demás) */
+.vacia {
+    background-color: #2c3e50;
+    cursor: default;
+}
+
+/* Botón de reiniciar */
+#btn-reiniciar {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btn-reiniciar:hover {
+    background-color: #27ae60;
+}
